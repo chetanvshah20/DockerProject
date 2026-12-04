@@ -1,5 +1,5 @@
 <?php
-$Host = "172.31.30.59";
+$Host = "172-31-26-174";
 $Database = "payroll_db";
 $UserName = "root";
 $Password = "Admin@123";
